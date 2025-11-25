@@ -1,0 +1,22 @@
+# Dependencias y artefactos de Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de entorno/locales
+.env
+.env.*
+.cypress.env.json
+
+# Salidas de Cypress y cobertura
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+coverage/
+reports/
+
+# Caché del sistema/IDE
+.DS_Store
+.vscode/
+.idea/
